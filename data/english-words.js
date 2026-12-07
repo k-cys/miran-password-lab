@@ -1,0 +1,27 @@
+// Frequent English words that appear inside passwords (authored for this lab).
+// Ordered roughly from most to least common in passwords. Read-only educational data.
+export const ENGLISH_WORDS = Object.freeze([
+  'password', 'pass', 'love', 'welcome', 'admin', 'login', 'hello', 'secret', 'master', 'monkey',
+  'dragon', 'sunshine', 'princess', 'football', 'soccer', 'baseball', 'iloveyou', 'shadow',
+  'superman', 'batman', 'michael', 'charlie', 'freedom', 'whatever', 'trustno', 'starwars',
+  'computer', 'internet', 'summer', 'winter', 'spring', 'autumn', 'flower', 'angel', 'baby',
+  'happy', 'lucky', 'star', 'moon', 'sun', 'sky', 'blue', 'red', 'green', 'black', 'white',
+  'gold', 'silver', 'diamond', 'tiger', 'lion', 'eagle', 'falcon', 'wolf', 'bear', 'cat', 'dog',
+  'horse', 'apple', 'orange', 'banana', 'cherry', 'chocolate', 'coffee', 'cookie', 'pepper',
+  'cheese', 'hunter', 'killer', 'ninja', 'pirate', 'hacker', 'gamer', 'player', 'legend', 'hero',
+  'power', 'magic', 'super', 'test', 'guest', 'user', 'root', 'system', 'server', 'office',
+  'work', 'company', 'school', 'student', 'teacher', 'family', 'friend', 'friends', 'forever',
+  'always', 'sweet', 'honey', 'cute', 'pretty', 'beautiful', 'queen', 'king', 'prince', 'lady',
+  'boss', 'money', 'cash', 'rich', 'life', 'live', 'dream', 'hope', 'faith', 'peace', 'heart',
+  'smile', 'music', 'guitar', 'rock', 'metal', 'jesus', 'god', 'mother', 'father', 'sister',
+  'brother', 'house', 'home', 'city', 'world', 'earth', 'water', 'fire', 'ice', 'snow', 'rain',
+  'storm', 'thunder', 'light', 'dark', 'night', 'day', 'morning', 'monday', 'friday', 'sunday',
+  'january', 'february', 'march', 'april', 'june', 'july', 'august', 'september', 'october',
+  'november', 'december', 'phone', 'mobile', 'email', 'google', 'facebook', 'apple', 'samsung',
+  'iphone', 'windows', 'linux', 'security', 'secure', 'change', 'changeme', 'default', 'access',
+  'letmein', 'open', 'sesame', 'qwerty', 'zxcvbn', 'abc', 'one', 'two', 'three', 'first', 'new',
+  'old', 'big', 'small', 'good', 'bad', 'best', 'cool', 'crazy', 'fun', 'game', 'games', 'play',
+  'car', 'cars', 'ferrari', 'porsche', 'mercedes', 'bmw', 'toyota', 'nissan', 'lexus', 'speed',
+  'racing', 'team', 'club', 'champion', 'winner', 'victory', 'royal', 'desert', 'ocean', 'island',
+  'mountain', 'river', 'garden', 'rose', 'jasmine', 'lily', 'palm', 'camel', 'falcon', 'pearl',
+]);

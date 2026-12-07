@@ -1,0 +1,78 @@
+/* Base styles, scoped to the lab. The two body/page rules at the end apply only to the
+   standalone index.html page (class "miran-page") and are not needed when embedding. */
+
+.miran-pwlab {
+  font-family: var(--miran-font);
+  font-size: var(--miran-fs-md);
+  line-height: 1.65;
+  color: var(--miran-text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.miran-pwlab *,
+.miran-pwlab *::before,
+.miran-pwlab *::after { box-sizing: border-box; }
+
+.miran-pwlab h1,
+.miran-pwlab h2,
+.miran-pwlab h3,
+.miran-pwlab h4 { margin: 0 0 var(--miran-space-3); line-height: 1.3; font-weight: 700; }
+.miran-pwlab h1 { font-size: var(--miran-fs-xl); }
+.miran-pwlab h2 { font-size: var(--miran-fs-xl); }
+.miran-pwlab h3 { font-size: var(--miran-fs-lg); }
+.miran-pwlab h4 { font-size: var(--miran-fs-md); }
+.miran-pwlab p { margin: 0 0 var(--miran-space-3); }
+.miran-pwlab ul,
+.miran-pwlab ol { margin: 0; padding: 0; }
+.miran-pwlab code { font-family: var(--miran-mono); }
+.miran-pwlab a { color: var(--miran-mint); }
+.miran-pwlab img { max-width: 100%; }
+
+.miran-pwlab :focus-visible { outline: none; box-shadow: var(--miran-focus); border-radius: var(--miran-radius-sm); }
+.miran-pwlab [hidden] { display: none !important; }
+
+.miran-pwlab .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.miran-pwlab .skip-link {
+  position: absolute; inset-inline-start: var(--miran-space-4); top: -60px; z-index: 10;
+  padding: var(--miran-space-2) var(--miran-space-4); border-radius: var(--miran-pill);
+  background: var(--miran-green); color: var(--miran-dark); font-weight: 600; text-decoration: none;
+}
+.miran-pwlab .skip-link:focus { top: var(--miran-space-3); }
+
+.miran-pwlab .muted { color: var(--miran-text-muted); }
+.miran-pwlab .icon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Mirror direction-bearing icons in RTL. */
+.miran-pwlab[dir='rtl'] .btn-arrow .icon { transform: scaleX(-1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .miran-pwlab *, .miran-pwlab *::before, .miran-pwlab *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; scroll-behavior: auto !important;
+  }
+}
+
+/* ---- Standalone page only ---------------------------------------------- */
+body.miran-page {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(0, 200, 150, 0.16), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgba(34, 211, 167, 0.08), transparent 60%),
+    #081711;
+  color: #E8F5EF;
+  font-family: 'Miran Sans', 'Segoe UI', Tahoma, system-ui, sans-serif;
+}
+
+.miran-pwlab-host .boot-notice {
+  max-width: 720px; margin: 15vh auto 0; padding: 24px; text-align: center;
+  border: 1px solid rgba(34, 211, 167, 0.2); border-radius: 16px; background: #10291F;
+}
+.miran-pwlab-host .boot-loading { font-size: 1.1rem; font-weight: 600; color: #22D3A7; }
+.boot-help { color: #A5C4B8; line-height: 1.7; text-align: start; }
+.boot-help code { background: rgba(0, 0, 0, 0.3); padding: 1px 6px; border-radius: 6px; color: #E8F5EF; }

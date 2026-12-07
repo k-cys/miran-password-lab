@@ -1,0 +1,77 @@
+/* MIRAN design tokens for the Password Security Lab.
+   Brand palette from the MIRAN brand sheet:
+     #0B1F17 dark green (trust, stability)   #00C896 MIRAN green (life, progress)
+     #22D3A7 mint (interaction, clarity)      #E8F5EF off-white (calm, balance)
+   All variables are scoped to .miran-pwlab so the lab cannot clash with a host page.
+   A host can override any --miran-* variable with its own rule on .miran-pwlab. */
+
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Miran Sans'; src: url('../assets/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Miran Mono'; src: url('../assets/fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Miran Mono'; src: url('../assets/fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+
+.miran-pwlab,
+.miran-pwlab-host {
+  /* Brand */
+  --miran-dark: #0B1F17;
+  --miran-green: #00C896;
+  --miran-mint: #22D3A7;
+  --miran-offwhite: #E8F5EF;
+
+  /* Surfaces (derived from the brand dark green) */
+  --miran-bg: #081711;
+  --miran-bg-2: #0B1F17;
+  --miran-surface: #10291F;
+  --miran-surface-2: #143428;
+  --miran-border: rgba(34, 211, 167, 0.16);
+  --miran-border-strong: rgba(34, 211, 167, 0.38);
+
+  /* Text */
+  --miran-text: #E8F5EF;
+  --miran-text-muted: #A5C4B8;
+  --miran-text-on-light: #0B1F17;
+  --miran-text-on-light-muted: #3F5E52;
+
+  /* Status (semantic only, never used as brand colours) */
+  --miran-critical: #FF7A6E;
+  --miran-warning: #F5B84B;
+  --miran-fair: #E3D85C;
+  --miran-good: #22D3A7;
+  --miran-strong: #00C896;
+  --miran-critical-bg: rgba(255, 122, 110, 0.12);
+  --miran-warning-bg: rgba(245, 184, 75, 0.12);
+  --miran-good-bg: rgba(0, 200, 150, 0.12);
+
+  /* Type */
+  --miran-font: 'Miran Sans', 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
+  --miran-mono: 'Miran Mono', 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --miran-fs-xs: 0.8125rem;
+  --miran-fs-sm: 0.9375rem;
+  --miran-fs-md: 1rem;
+  --miran-fs-lg: 1.25rem;
+  --miran-fs-xl: 1.625rem;
+  --miran-fs-2xl: 2.125rem;
+
+  /* Shape and spacing */
+  --miran-radius-sm: 10px;
+  --miran-radius: 16px;
+  --miran-radius-lg: 22px;
+  --miran-pill: 999px;
+  --miran-space-1: 4px;
+  --miran-space-2: 8px;
+  --miran-space-3: 12px;
+  --miran-space-4: 16px;
+  --miran-space-5: 24px;
+  --miran-space-6: 32px;
+  --miran-space-7: 48px;
+  --miran-max-width: 1200px;
+  --miran-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --miran-focus: 0 0 0 3px rgba(34, 211, 167, 0.55);
+  --miran-transition: 160ms ease;
+}

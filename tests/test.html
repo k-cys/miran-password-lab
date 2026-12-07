@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The test page may read the lab's own source files (connect-src 'self') to scan them. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>MIRAN Password Lab: tests</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="tests.css">
+  <script type="module" src="run-browser.js"></script>
+</head>
+<body class="miran-page">
+  <main class="miran-pwlab test-page">
+    <h1>MIRAN Password Security Lab: automated tests</h1>
+    <p class="muted">Serve the lab folder with a local server and open <code>/tests/test.html</code>. Worker tests take up to a minute.</p>
+    <p id="summary" class="summary">Running…</p>
+    <ol id="results" class="results"></ol>
+  </main>
+</body>
+</html>

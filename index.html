@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--
+    Privacy by design: connect-src 'none' makes the browser block every fetch, XHR, WebSocket
+    and beacon from this page, so nothing typed in the lab can be sent anywhere.
+    Everything else loads only from this folder ('self'): no CDN, analytics or third-party code.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1F17">
+  <title>مختبر أمن كلمات المرور | MIRAN Password Security Lab</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="miran-page">
+  <div id="miran-pwlab-root" class="miran-pwlab-host">
+    <!-- Shown until the lab starts. If it stays, the page was opened without a local server. -->
+    <div class="boot-notice">
+      <p class="boot-loading">جارٍ تحميل المختبر… · Loading the lab…</p>
+      <div class="boot-help">
+        <p lang="ar" dir="rtl"><strong>إذا بقيت هذه الرسالة:</strong> افتح المجلد عبر خادم محلي بدل فتح الملف مباشرة. مثال: نفّذ <code dir="ltr">python -m http.server 8080</code> داخل المجلد ثم افتح <code dir="ltr">http://localhost:8080</code>. التفاصيل في ملف README.</p>
+        <p lang="en" dir="ltr"><strong>If this message stays:</strong> serve the folder with a local web server instead of opening the file directly. For example, run <code>python -m http.server 8080</code> in this folder and open <code>http://localhost:8080</code>. See README.md.</p>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <p class="boot-help">يحتاج المختبر إلى تفعيل JavaScript. · This lab needs JavaScript enabled.</p>
+  </noscript>
+</body>
+</html>

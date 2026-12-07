@@ -1,0 +1,10 @@
+.test-page { max-width: 960px; margin: 0 auto; padding: 24px; }
+.test-page .summary { font-weight: 700; font-size: 1.2rem; }
+.test-page .summary.is-pass { color: var(--miran-green); }
+.test-page .summary.is-fail { color: var(--miran-critical); }
+.test-page .results { display: grid; gap: 6px; list-style: none; }
+.test-page .res { padding: 8px 12px; border-radius: 8px; background: var(--miran-surface); font-family: var(--miran-mono); font-size: 0.85rem; }
+.test-page .res-pass { border-inline-start: 4px solid var(--miran-green); }
+.test-page .res-fail { border-inline-start: 4px solid var(--miran-critical); }
+.test-page .res-skip { opacity: 0.6; }
+.test-page pre { white-space: pre-wrap; color: var(--miran-critical); margin: 6px 0 0; }

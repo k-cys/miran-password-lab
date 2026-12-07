@@ -1,0 +1,39 @@
+/* Print / "Save as PDF" layout for the stage 7 report. Light background, MIRAN accents. */
+@page { margin: 14mm; }
+
+body.miran-page { background: #fff !important; color: #0B1F17 !important; }
+
+.miran-pwlab { color: #0B1F17; }
+.miran-pwlab .pl-stepper,
+.miran-pwlab .pl-nav,
+.miran-pwlab .pl-ribbon,
+.miran-pwlab .pl-lang,
+.miran-pwlab .skip-link,
+.miran-pwlab .report-actions,
+.miran-pwlab .quiz-card .btn,
+.miran-pwlab .btn { display: none !important; }
+
+.miran-pwlab .pl-shell { padding: 0; max-width: none; }
+.miran-pwlab .pl-header { border-bottom: 2px solid #00C896; }
+.miran-pwlab .pl-tagline { color: #00A27A; }
+.miran-pwlab .card,
+.miran-pwlab .card-light,
+.miran-pwlab .card-console {
+  background: #fff !important; color: #0B1F17 !important; box-shadow: none !important;
+  border: 1px solid #BFDCD0 !important; break-inside: avoid; page-break-inside: avoid;
+}
+.miran-pwlab .stage { animation: none; gap: 12px; }
+.miran-pwlab .muted,
+.miran-pwlab .lead,
+.miran-pwlab .kv dt,
+.miran-pwlab .tip p,
+.miran-pwlab .habit p { color: #3F5E52 !important; }
+.miran-pwlab .masked,
+.miran-pwlab .tip-example { background: #E8F5EF !important; color: #0B1F17 !important; }
+.miran-pwlab .stage-icon { background: #E8F5EF; color: #00A27A; border-color: #BFDCD0; }
+.miran-pwlab .tag { background: #FFF4DE; color: #8A5A00; border-color: #F0D49A; }
+.miran-pwlab .score-num { color: #00A27A; }
+.miran-pwlab .meter-seg { background: #E3EEE9; }
+.miran-pwlab .note { background: #F2FAF6; color: #3F5E52; }
+.miran-pwlab .grid-2 { grid-template-columns: 1fr 1fr; }
+.miran-pwlab .quiz-opt input { accent-color: #00A27A; }
